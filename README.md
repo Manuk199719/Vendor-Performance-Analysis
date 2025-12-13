@@ -99,9 +99,9 @@ The objective of this project is to evaluate vendor performance using key metric
 
 ## 📬 **Contact**
 
-**Name:** Kumari Manu
-**LinkedIn:** https://www.linkedin.com/in/manu-kumari-749155221/
-**Email:** manu97kumari@gmail.com
+**Name:** *Kumari Manu*
+**LinkedIn:** *https://www.linkedin.com/in/manu-kumari-749155221/*
+**Email:** *manu97kumari@gmail.com*
 
 ---
 
